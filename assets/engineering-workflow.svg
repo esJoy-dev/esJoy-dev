@@ -86,12 +86,8 @@
   <rect x="130" y="641" width="515" height="120" rx="20" fill="url(#glass)" stroke="#56e7af" stroke-width="1.8"/>
   <path d="M148 643h140" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
   <text x="388" y="678" text-anchor="middle" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold">USER REVIEW &amp; APPROVAL</text>
-  <circle cx="590" cy="671" r="11" fill="#ffb020"/>
-  <path d="M585.5 666.5l9 9 M594.5 666.5l-9 9" fill="none" stroke="#3d2604" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="590" cy="671" r="15" fill="none" stroke="#ffd166" stroke-width="2.5" class="fx kGAh"/>
-  <circle cx="616" cy="671" r="11" fill="#3dff9e"/>
-  <path d="M611 671l3.5 3.5 7 -8.5" fill="none" stroke="#07401f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="616" cy="671" r="15" fill="none" stroke="#7dffc0" stroke-width="2.5" class="fx kGGh"/>
+  <g class="fx kGAh"><circle cx="610" cy="671" r="11" fill="#ffb020"/><path d="M605.5 666.5l9 9 M614.5 666.5l-9 9" fill="none" stroke="#3d2604" stroke-width="2.5" stroke-linecap="round"/></g>
+  <g class="fx kGGh"><circle cx="610" cy="671" r="11" fill="#3dff9e"/><path d="M605 671l4 4 8.5 -9.5" fill="none" stroke="#07401f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
   <text x="388" y="709" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="19">The user reviews and refines verified work.</text>
   <text x="388" y="735" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="19">Approve to proceed; decline returns it for rework.</text>
   <path d="M645 701H748" fill="none" stroke="#4de8f5" stroke-width="3" marker-end="url(#cyanArrow)"/>
