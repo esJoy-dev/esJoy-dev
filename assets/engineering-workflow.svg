@@ -32,7 +32,7 @@
       @keyframes kC{0%,33.8%{opacity:0;stroke-dashoffset:20}34.4%{opacity:1}38.2%{opacity:1}39%,100%{opacity:0;stroke-dashoffset:-65}}
       @keyframes kRW{0%,48.8%{opacity:0;stroke-dashoffset:26}49.6%{opacity:1}58%{opacity:1}58.8%,100%{opacity:0;stroke-dashoffset:-65}}
       @keyframes kD{0%,83.8%{opacity:0;stroke-dashoffset:20}84.4%{opacity:1}86.9%{opacity:1}87.5%,100%{opacity:0;stroke-dashoffset:-100}}
-      @keyframes kL{0%,93.8%{opacity:0;stroke-dashoffset:34}94.2%{opacity:1}99.6%{opacity:1}100%{opacity:0;stroke-dashoffset:-1606}}
+      @keyframes kL{0%,93.8%{opacity:0;stroke-dashoffset:34}94.2%{opacity:1}99.6%{opacity:1}100%{opacity:0;stroke-dashoffset:-1684}}
       @keyframes flowF{to{stroke-dashoffset:-34}}
       .flowF{animation:flowF 2.6s linear infinite}
       .breathe{animation:breathe 4s ease-in-out infinite}
@@ -45,8 +45,8 @@
   <rect x="40" y="28" width="5" height="26" rx="2.5" fill="#45e5f5"/>
   <text x="55" y="49" fill="#f0f7ff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" letter-spacing="2">MY ENGINEERING LOOP</text>
 
-  <rect x="55" y="105" width="1090" height="230" rx="24" fill="url(#mintglass)" stroke="#56e7af" stroke-width="2"/>
-  <path d="M75 107h150" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
+  <rect x="135" y="105" width="930" height="230" rx="24" fill="url(#mintglass)" stroke="#56e7af" stroke-width="2"/>
+  <path d="M155 107h150" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
   <text x="600" y="145" text-anchor="middle" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" letter-spacing="1.5">EXPLORE &amp; ARCHITECT</text>
   <rect x="165" y="168" width="360" height="142" rx="16" fill="url(#glass)" stroke="#56e7af" stroke-opacity=".8" stroke-width="1.5"/>
   <text x="345" y="201" text-anchor="middle" fill="#b8ffe1" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" letter-spacing="1">USER SETS DIRECTION</text>
@@ -86,10 +86,12 @@
   <rect x="130" y="641" width="515" height="120" rx="20" fill="url(#glass)" stroke="#56e7af" stroke-width="1.8"/>
   <path d="M148 643h140" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
   <text x="388" y="678" text-anchor="middle" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold">USER REVIEW &amp; APPROVAL</text>
-  <circle cx="610" cy="671" r="13" fill="#ff8c32" class="fx kGA"/>
-  <circle cx="610" cy="671" r="13" fill="#3dff9e" class="fx kGG"/>
-  <g class="fx kGAh"><path d="M605 666l10 10 M615 666l-10 10" fill="none" stroke="#3a1a02" stroke-width="2.5" stroke-linecap="round"/></g>
-  <g class="fx kGGh"><path d="M604 671l4 4 8 -9" fill="none" stroke="#07401f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <circle cx="590" cy="671" r="11" fill="#ffb020"/>
+  <path d="M585.5 666.5l9 9 M594.5 666.5l-9 9" fill="none" stroke="#3d2604" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="590" cy="671" r="15" fill="none" stroke="#ffd166" stroke-width="2.5" class="fx kGAh"/>
+  <circle cx="616" cy="671" r="11" fill="#3dff9e"/>
+  <path d="M611 671l3.5 3.5 7 -8.5" fill="none" stroke="#07401f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="616" cy="671" r="15" fill="none" stroke="#7dffc0" stroke-width="2.5" class="fx kGGh"/>
   <text x="388" y="709" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="19">The user reviews and refines verified work.</text>
   <text x="388" y="735" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="19">Approve to proceed; decline returns it for rework.</text>
   <path d="M645 701H748" fill="none" stroke="#4de8f5" stroke-width="3" marker-end="url(#cyanArrow)"/>
@@ -106,7 +108,7 @@
 
   <path d="M300 641V572" fill="none" stroke="#b08cff" stroke-width="2.5" stroke-dasharray="9 8" marker-end="url(#violetArrow)"/>
   <text x="415" y="618" text-anchor="middle" fill="#cdbdff" font-family="Arial, Helvetica, sans-serif" font-size="16">DECLINED · REWORK</text>
-  <path d="M960 761V812H25V220H53" fill="none" stroke="#b08cff" stroke-width="2.5" stroke-dasharray="9 8" marker-end="url(#violetArrow)"/>
+  <path d="M960 761V812H25V220H131" fill="none" stroke="#b08cff" stroke-width="2.5" stroke-dasharray="9 8" marker-end="url(#violetArrow)"/>
   <text x="600" y="800" text-anchor="middle" fill="#cdbdff" font-family="Arial, Helvetica, sans-serif" font-size="18">OPERATE → LEARN — feedback informs the next direction</text>
 
   <rect x="185" y="830" width="830" height="68" rx="16" fill="#101b34" fill-opacity=".95" stroke="#45a2ff" stroke-width="2"/>
@@ -128,7 +130,7 @@
   <text x="1008" y="974" fill="#9fb3c8" font-family="Arial, Helvetica, sans-serif" font-size="15">checks at key stages</text>
 
   <!-- Narrative animation overlays follow the same direction, delivery, review, and release sequence. -->
-  <rect x="55" y="105" width="1090" height="230" rx="24" fill="none" stroke="#7dffd2" stroke-width="5" class="fx kBox"/>
+  <rect x="135" y="105" width="930" height="230" rx="24" fill="none" stroke="#7dffd2" stroke-width="5" class="fx kBox"/>
   <rect x="100" y="448" width="420" height="122" rx="16" fill="none" stroke="#7ceeff" stroke-width="5" class="fx kImpl"/>
   <rect x="680" y="448" width="420" height="122" rx="16" fill="none" stroke="#7ceeff" stroke-width="5" class="fx kVer"/>
   <rect x="750" y="641" width="320" height="120" rx="20" fill="none" stroke="#7dffd2" stroke-width="5" class="fx kRel"/>
@@ -138,5 +140,5 @@
   <path d="M600 598V637" stroke="#b6f7ff" stroke-width="4" stroke-dasharray="20 120" class="fx cm kC"/>
   <path d="M300 641V574" stroke="#ffc873" stroke-width="4" stroke-dasharray="26 40" class="fx cm kRW"/>
   <path d="M645 701H747" stroke="#b6f7ff" stroke-width="4" stroke-dasharray="20 100" class="fx cm kD"/>
-  <path d="M960 761V812H25V220H53" stroke="#d7bbff" stroke-width="4" stroke-dasharray="34 1570" class="fx cm kL"/>
+  <path d="M960 761V812H25V220H129" stroke="#d7bbff" stroke-width="4" stroke-dasharray="34 1650" class="fx cm kL"/>
 </svg>
