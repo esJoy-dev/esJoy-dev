@@ -6,8 +6,6 @@
     <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#3a6683" stroke-opacity=".16" stroke-width="1"/></pattern>
     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#28516b" stop-opacity=".76"/><stop offset=".48" stop-color="#1a314b" stop-opacity=".78"/><stop offset="1" stop-color="#262b53" stop-opacity=".86"/></linearGradient>
     <linearGradient id="mintglass" x2="1" y2="1"><stop stop-color="#12554f" stop-opacity=".9"/><stop offset="1" stop-color="#113e48" stop-opacity=".9"/></linearGradient>
-    <linearGradient id="amberglass" x2="1" y2="1"><stop stop-color="#4d3714" stop-opacity=".8"/><stop offset="1" stop-color="#382a0e" stop-opacity=".85"/></linearGradient>
-    <linearGradient id="edge" x2="1" y2="0"><stop stop-color="#4fe4f6"/><stop offset="1" stop-color="#a98bff"/></linearGradient>
     <marker id="cyanArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#4de8f5"/></marker>
     <marker id="violetArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#b08cff"/></marker>
     <style>
@@ -43,45 +41,45 @@
 
   <rect x="35" y="105" width="650" height="346" rx="24" fill="url(#mintglass)" stroke="#56e7af" stroke-width="2"/>
   <path d="M55 107h150" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
-  <text x="65" y="145" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" letter-spacing="1">EXPLORE &amp; ARCHITECT</text>
-  <rect x="65" y="168" width="590" height="118" rx="16" fill="url(#glass)" stroke="#56e7af" stroke-opacity=".8" stroke-width="1.5"/>
+  <text x="360" y="145" text-anchor="middle" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" letter-spacing="1">EXPLORE &amp; ARCHITECT</text>
+  <rect x="120" y="168" width="480" height="118" rx="16" fill="url(#glass)" stroke="#56e7af" stroke-opacity=".8" stroke-width="1.5"/>
   <text x="360" y="205" text-anchor="middle" fill="#b8ffe1" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" letter-spacing=".7">USER SETS DIRECTION</text>
   <text x="360" y="238" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Set the problem and constraints;</text>
   <text x="360" y="264" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">establish canonical project docs first.</text>
-  <rect x="65" y="308" width="590" height="118" rx="16" fill="url(#amberglass)" stroke="#e0a44e" stroke-opacity=".9" stroke-width="1.5"/>
-  <path d="M81 310h120" stroke="#ffd9a0" stroke-opacity=".35" stroke-width="2"/>
-  <text x="360" y="345" text-anchor="middle" fill="#ffd9a0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" letter-spacing=".7">AGENT ASSISTED</text>
-  <text x="360" y="378" text-anchor="middle" fill="#ecdcc3" font-family="Arial, Helvetica, sans-serif" font-size="22">Scrub sources and research useful</text>
-  <text x="360" y="404" text-anchor="middle" fill="#ecdcc3" font-family="Arial, Helvetica, sans-serif" font-size="22">information to strengthen the docs.</text>
+  <rect x="120" y="308" width="480" height="118" rx="16" fill="url(#glass)" stroke="#5de8ff" stroke-opacity=".9" stroke-width="1.5"/>
+  <path d="M136 310h120" stroke="#9df3ff" stroke-opacity=".4" stroke-width="2"/>
+  <text x="360" y="345" text-anchor="middle" fill="#7ff0ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" letter-spacing=".7">AGENT ASSISTED</text>
+  <text x="360" y="378" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Scrub sources and research useful</text>
+  <text x="360" y="404" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">information to strengthen the docs.</text>
 
   <path d="M360 451V494" fill="none" stroke="#4de8f5" stroke-width="3" marker-end="url(#cyanArrow)"/>
   <rect x="35" y="499" width="650" height="401" rx="24" fill="#1c2344" fill-opacity=".55" stroke="#b08cff" stroke-width="2"/>
   <path d="M70 521c-4 0 -7 3 -7 6s3 6 7 6c6 0 11 -12 16 -12c4 0 7 3 7 6s-3 6 -7 6c-5 0 -10 -12 -16 -12z" fill="none" stroke="#b9a5ff" stroke-width="2.5" stroke-linecap="round"/>
   <text x="105" y="534" fill="#d8c9ff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" letter-spacing="2">DELIVERY LOOP</text>
-  <rect x="75" y="564" width="570" height="118" rx="16" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.8"/>
+  <rect x="75" y="564" width="570" height="118" rx="16" fill="url(#glass)" stroke="#5de8ff" stroke-width="1.8"/>
   <path d="M91 566h120" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
   <text x="360" y="601" text-anchor="middle" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold">IMPLEMENT</text>
   <text x="360" y="634" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Agents build in short, reviewable</text>
   <text x="360" y="660" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">steps guided by the user's direction.</text>
   <path d="M360 682V725" fill="none" stroke="#4de8f5" stroke-width="3" marker-end="url(#cyanArrow)"/>
-  <rect x="75" y="730" width="570" height="118" rx="16" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.8"/>
+  <rect x="75" y="730" width="570" height="118" rx="16" fill="url(#glass)" stroke="#5de8ff" stroke-width="1.8"/>
   <path d="M91 732h120" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
   <text x="360" y="767" text-anchor="middle" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold">VERIFY</text>
   <rect x="590" y="742" width="30" height="30" rx="8" fill="none" stroke="#5de8ff" stroke-width="3.5"/>
   <path d="M596 757l5 6 10 -11" fill="none" stroke="#5de8ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="360" y="800" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Agents test and inspect outputs;</text>
   <text x="360" y="826" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">findings loop back for rework.</text>
-  <path d="M645 789H670V623H647" fill="none" stroke="#b08cff" stroke-width="2.5" stroke-dasharray="9 8" class="flowF" marker-end="url(#violetArrow)"/>
+  <path d="M645 789H670V623H647" fill="none" stroke="#4de8f5" stroke-width="2.5" stroke-dasharray="9 8" class="flowF" marker-end="url(#cyanArrow)"/>
   <text x="360" y="878" text-anchor="middle" fill="#cdbdff" font-family="Arial, Helvetica, sans-serif" font-size="20">FINDINGS RETURN TO IMPLEMENT</text>
 
   <path d="M360 900V943" fill="none" stroke="#4de8f5" stroke-width="3" marker-end="url(#cyanArrow)"/>
-  <rect x="65" y="948" width="590" height="118" rx="20" fill="url(#glass)" stroke="#7491ac" stroke-width="1.8"/>
-  <path d="M83 950h140" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
+  <rect x="108" y="948" width="505" height="118" rx="20" fill="url(#glass)" stroke="#56e7af" stroke-width="1.8"/>
+  <path d="M126 950h140" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
   <text x="360" y="985" text-anchor="middle" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold">USER REVIEW &amp; APPROVAL</text>
-  <circle cx="615" cy="980" r="13" fill="#ff8c32" class="fx kGA"/>
-  <circle cx="615" cy="980" r="13" fill="#3dff9e" class="fx kGG"/>
-  <g class="fx kGAh"><path d="M610 975l10 10 M620 975l-10 10" fill="none" stroke="#3a1a02" stroke-width="2.5" stroke-linecap="round"/></g>
-  <g class="fx kGGh"><path d="M609 980l4 4 8 -9" fill="none" stroke="#07401f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <circle cx="583" cy="980" r="13" fill="#ff8c32" class="fx kGA"/>
+  <circle cx="583" cy="980" r="13" fill="#3dff9e" class="fx kGG"/>
+  <g class="fx kGAh"><path d="M578 975l10 10 M588 975l-10 10" fill="none" stroke="#3a1a02" stroke-width="2.5" stroke-linecap="round"/></g>
+  <g class="fx kGGh"><path d="M577 980l4 4 8 -9" fill="none" stroke="#07401f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
   <text x="360" y="1018" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Review and refine the verified work;</text>
   <text x="360" y="1044" text-anchor="middle" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">approve to continue, or decline to rework.</text>
   <path d="M250 948V915H50V623H73" fill="none" stroke="#b08cff" stroke-width="2.5" stroke-dasharray="9 8" marker-end="url(#violetArrow)"/>
