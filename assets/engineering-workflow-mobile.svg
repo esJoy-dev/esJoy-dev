@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1850" viewBox="0 0 720 1850" role="img" aria-labelledby="title desc">
+  <title id="title">My User-Led Engineering Loop — Mobile</title>
+  <desc id="desc">Mobile view of the user-led workflow: the user establishes direction and canonical project documentation with agent-assisted research before implementation. Agents implement and verify; findings return to implementation. The user reviews, refines, and may approve release. Declined work loops back to implementation, and operations feed learning into the next direction. Security checks inform design and release.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061826"/><stop offset=".55" stop-color="#0e2a40"/><stop offset="1" stop-color="#122540"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#3a6683" stroke-opacity=".16" stroke-width="1"/></pattern>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#28516b" stop-opacity=".76"/><stop offset=".48" stop-color="#1a314b" stop-opacity=".78"/><stop offset="1" stop-color="#262b53" stop-opacity=".86"/></linearGradient>
+    <linearGradient id="mintglass" x2="1" y2="1"><stop stop-color="#12554f" stop-opacity=".9"/><stop offset="1" stop-color="#113e48" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="edge" x2="1" y2="0"><stop stop-color="#4fe4f6"/><stop offset="1" stop-color="#a98bff"/></linearGradient>
+    <marker id="cyanArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#4de8f5"/></marker>
+    <marker id="violetArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#b08cff"/></marker>
+    <style>
+      .fx{opacity:0;animation-duration:16s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+      .cm{fill:none;stroke-linecap:round;animation-timing-function:linear}
+      .kBox{animation-name:kBox}.kImpl{animation-name:kImpl}.kVer{animation-name:kVer}.kRel{animation-name:kRel}
+      .kGA{animation-name:kGA}.kGAh{animation-name:kGAh}.kGG{animation-name:kGG}.kGGh{animation-name:kGGh}.kCont{animation-name:kCont}
+      .kA{animation-name:kA}.kB{animation-name:kB}.kC{animation-name:kC}.kRW{animation-name:kRW}.kD{animation-name:kD}.kL{animation-name:kL}
+      @keyframes kBox{0%{opacity:0}1.5%{opacity:.85}6%{opacity:.85}7.5%,100%{opacity:0}}
+      @keyframes kImpl{0%,11.9%{opacity:0}13%{opacity:.85}20%{opacity:.85}21.3%,100%{opacity:0}}
+      @keyframes kVer{0%,24.4%{opacity:0}25.5%{opacity:.85}32.5%{opacity:.85}33.8%,100%{opacity:0}}
+      @keyframes kRel{0%,87.5%{opacity:0}88.5%{opacity:.85}96%{opacity:.85}96.9%,100%{opacity:0}}
+      @keyframes kGA{0%,38.8%{opacity:0}39.6%{opacity:.25}48%{opacity:.25}48.8%,100%{opacity:0}}
+      @keyframes kGAh{0%,38.8%{opacity:0}39.6%{opacity:1}48%{opacity:1}48.8%,100%{opacity:0}}
+      @keyframes kGG{0%,76.3%{opacity:0}77%{opacity:.3}85.5%{opacity:.3}86.3%,100%{opacity:0}}
+      @keyframes kGGh{0%,76.3%{opacity:0}77.2%{opacity:1}85.5%{opacity:1}86.3%,100%{opacity:0}}
+      @keyframes kCont{0%,57.5%{opacity:0}58.2%{opacity:.85}61.5%{opacity:.85}62%,100%{opacity:0}}
+      @keyframes kA{0%,7.5%{opacity:0;stroke-dashoffset:20}8.2%{opacity:1}11.8%{opacity:1}13%,100%{opacity:0;stroke-dashoffset:-65}}
+      @keyframes kB{0%,21%{opacity:0;stroke-dashoffset:16}21.6%{opacity:1}24.6%{opacity:1}25.4%,100%{opacity:0;stroke-dashoffset:-50}}
+      @keyframes kC{0%,33.8%{opacity:0;stroke-dashoffset:20}34.4%{opacity:1}38.2%{opacity:1}39%,100%{opacity:0;stroke-dashoffset:-65}}
+      @keyframes kRW{0%,48.8%{opacity:0;stroke-dashoffset:26}49.6%{opacity:1}58%{opacity:1}58.8%,100%{opacity:0;stroke-dashoffset:-580}}
+      @keyframes kD{0%,83.8%{opacity:0;stroke-dashoffset:20}84.4%{opacity:1}86.9%{opacity:1}87.5%,100%{opacity:0;stroke-dashoffset:-70}}
+      @keyframes kL{0%,93.8%{opacity:0;stroke-dashoffset:34}94.2%{opacity:1}99.6%{opacity:1}100%{opacity:0;stroke-dashoffset:-1700}}
+      @media (prefers-reduced-motion:reduce){.fx{animation:none}}
+    </style>
+  </defs>
+  <rect x="5" y="5" width="710" height="1840" rx="28" fill="url(#bg)" stroke="#32617f" stroke-width="2"/>
+  <rect x="8" y="8" width="704" height="1834" rx="26" fill="url(#grid)"/>
+  <rect x="40" y="28" width="5" height="26" rx="2.5" fill="#45e5f5"/>
+  <text x="55" y="50" fill="#f0f7ff" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" letter-spacing="2">MY ENGINEERING LOOP</text>
+
+  <rect x="35" y="105" width="650" height="330" rx="24" fill="url(#mintglass)" stroke="#56e7af" stroke-width="2"/>
+  <path d="M55 107h150" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
+  <text x="65" y="151" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" letter-spacing="1">EXPLORE &amp; ARCHITECT</text>
+  <rect x="65" y="175" width="590" height="112" rx="16" fill="url(#glass)" stroke="#56e7af" stroke-opacity=".8" stroke-width="1.5"/>
+  <text x="90" y="210" fill="#b8ffe1" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" letter-spacing=".7">USER SETS DIRECTION</text>
+  <text x="90" y="244" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Set the problem and constraints;</text>
+  <text x="90" y="271" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">establish canonical project docs first.</text>
+  <rect x="65" y="300" width="590" height="112" rx="16" fill="url(#glass)" stroke="#56e7af" stroke-opacity=".8" stroke-width="1.5"/>
+  <text x="90" y="335" fill="#b8ffe1" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" letter-spacing=".7">AGENT-ASSISTED RESEARCH</text>
+  <text x="90" y="369" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Scrub sources and research useful</text>
+  <text x="90" y="396" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">information to strengthen the docs.</text>
+
+  <path d="M360 435V458" fill="none" stroke="#4de8f5" stroke-width="3" marker-end="url(#cyanArrow)"/>
+  <rect x="35" y="465" width="650" height="455" rx="24" fill="#1c2344" fill-opacity=".55" stroke="#b08cff" stroke-width="2"/>
+  <path d="M70 487c-4 0 -7 3 -7 6s3 6 7 6c6 0 11 -12 16 -12c4 0 7 3 7 6s-3 6 -7 6c-5 0 -10 -12 -16 -12z" fill="none" stroke="#b9a5ff" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="105" y="500" fill="#d8c9ff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" letter-spacing="2">DELIVERY LOOP</text>
+  <rect x="75" y="545" width="570" height="135" rx="16" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.8"/>
+  <path d="M91 547h120" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
+  <text x="105" y="585" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold">IMPLEMENT</text>
+  <text x="105" y="620" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Agents build in short, reviewable</text>
+  <text x="105" y="648" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">steps guided by the user's direction.</text>
+  <path d="M360 680V718" fill="none" stroke="#4de8f5" stroke-width="3" marker-end="url(#cyanArrow)"/>
+  <rect x="75" y="725" width="570" height="135" rx="16" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.8"/>
+  <path d="M91 727h120" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
+  <text x="105" y="765" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold">VERIFY</text>
+  <rect x="590" y="738" width="30" height="30" rx="8" fill="none" stroke="#5de8ff" stroke-width="3.5"/>
+  <path d="M596 753l5 6 10 -11" fill="none" stroke="#5de8ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="105" y="800" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Agents test and inspect outputs;</text>
+  <text x="105" y="828" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">findings loop back for rework.</text>
+  <path d="M645 790H670V615H647" fill="none" stroke="#b08cff" stroke-width="2.5" stroke-dasharray="9 8" marker-end="url(#violetArrow)"/>
+  <text x="360" y="895" text-anchor="middle" fill="#cdbdff" font-family="Arial, Helvetica, sans-serif" font-size="20">FINDINGS RETURN TO IMPLEMENT</text>
+
+  <path d="M360 920V955" fill="none" stroke="#4de8f5" stroke-width="3" marker-end="url(#cyanArrow)"/>
+  <rect x="65" y="960" width="590" height="190" rx="20" fill="url(#glass)" stroke="#7491ac" stroke-width="1.8"/>
+  <path d="M83 962h140" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
+  <text x="95" y="1005" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold">USER REVIEW &amp; APPROVAL</text>
+  <circle cx="615" cy="990" r="13" fill="#ffb454" class="fx kGA"/>
+  <circle cx="615" cy="990" r="13" fill="#56e7af" class="fx kGG"/>
+  <g class="fx kGAh"><path d="M610 985l10 10 M620 985l-10 10" fill="none" stroke="#493018" stroke-width="2.5" stroke-linecap="round"/></g>
+  <g class="fx kGGh"><path d="M609 990l4 4 8 -9" fill="none" stroke="#103e32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="95" y="1045" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Review and refine the verified work.</text>
+  <text x="95" y="1075" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Approve to continue; decline returns it</text>
+  <text x="95" y="1105" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">to implementation.</text>
+  <text x="505" y="941" text-anchor="middle" fill="#cdbdff" font-family="Arial, Helvetica, sans-serif" font-size="19">DECLINED · REWORK</text>
+  <path d="M250 960V940H50V615H73" fill="none" stroke="#b08cff" stroke-width="2.5" stroke-dasharray="9 8" marker-end="url(#violetArrow)"/>
+
+  <path d="M360 1150V1183" fill="none" stroke="#4de8f5" stroke-width="3" marker-end="url(#cyanArrow)"/>
+  <rect x="65" y="1190" width="590" height="165" rx="20" fill="#17293f" stroke="#7491ac" stroke-width="1.8"/>
+  <rect x="65" y="1190" width="590" height="165" rx="20" fill="url(#mintglass)" stroke="#56e7af" stroke-width="1.8" class="fx kRel"/>
+  <path d="M63 1192h120" stroke="#d9f9ff" stroke-opacity=".4" stroke-width="2"/>
+  <text x="95" y="1235" fill="#f5f9ff" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold">RELEASE</text>
+  <path d="M600 1210c-8 8 -11 19 -11 27v10h22v-10c0 -8 -3 -19 -11 -27z" fill="none" stroke="#7d96ae" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="600" cy="1232" r="5" fill="none" stroke="#7d96ae" stroke-width="3"/>
+  <text x="95" y="1275" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">Ship deliberately.</text>
+  <text x="95" y="1305" fill="#d7e5f2" font-family="Arial, Helvetica, sans-serif" font-size="22">The user approves every go-live.</text>
+  <path d="M360 1355V1440H20V220H63" fill="none" stroke="#b08cff" stroke-width="2.5" stroke-dasharray="9 8" marker-end="url(#violetArrow)"/>
+  <text x="360" y="1425" text-anchor="middle" fill="#cdbdff" font-family="Arial, Helvetica, sans-serif" font-size="19">OPERATE → LEARN — feedback informs the next direction</text>
+
+  <rect x="75" y="1500" width="570" height="100" rx="16" fill="#101b34" fill-opacity=".95" stroke="#45a2ff" stroke-width="2"/>
+  <path d="M108 1520l10 4v6c0 6 -4.5 9.5 -10 12c-5.5 -2.5 -10 -6 -10 -12v-6z" fill="none" stroke="#45a2ff" stroke-width="3" stroke-linejoin="round"/>
+  <text x="135" y="1538" fill="#d6e6ff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" letter-spacing=".5">SECURITY INFORMS DESIGN &amp; RELEASE</text>
+  <text x="135" y="1568" fill="#93b6ea" font-family="Arial, Helvetica, sans-serif" font-size="19">Review risks, dependencies, and configuration.</text>
+
+  <rect x="75" y="1630" width="18" height="18" rx="5" fill="#0f493f" stroke="#56e7af" stroke-width="1.5"/>
+  <text x="105" y="1647" fill="#dce8f5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold">USERS DECIDE</text>
+  <text x="105" y="1673" fill="#9fb3c8" font-family="Arial, Helvetica, sans-serif" font-size="18">direction · docs · approval · release</text>
+  <rect x="75" y="1700" width="18" height="18" rx="5" fill="#14324a" stroke="#4de8f5" stroke-width="1.5"/>
+  <text x="105" y="1717" fill="#dce8f5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold">AGENTS ASSIST &amp; ITERATE</text>
+  <text x="105" y="1743" fill="#9fb3c8" font-family="Arial, Helvetica, sans-serif" font-size="18">research · build · verify · refine</text>
+  <path d="M75 1782h22" fill="none" stroke="#b08cff" stroke-width="3" stroke-dasharray="9 8"/>
+  <text x="107" y="1789" fill="#dce8f5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold">FEEDBACK &amp; LEARNING</text>
+  <text x="107" y="1815" fill="#9fb3c8" font-family="Arial, Helvetica, sans-serif" font-size="18">rework · operations · next direction</text>
+
+  <!-- Animated highlights follow the same stages and preserve both return loops. -->
+  <rect x="35" y="105" width="650" height="330" rx="24" fill="none" stroke="#7dffd2" stroke-width="5" class="fx kBox"/>
+  <rect x="75" y="545" width="570" height="135" rx="16" fill="none" stroke="#7ceeff" stroke-width="5" class="fx kImpl"/>
+  <rect x="75" y="725" width="570" height="135" rx="16" fill="none" stroke="#7ceeff" stroke-width="5" class="fx kVer"/>
+  <rect x="35" y="465" width="650" height="455" rx="24" fill="none" stroke="#cbb0ff" stroke-width="4" class="fx kCont"/>
+  <rect x="65" y="1190" width="590" height="165" rx="20" fill="none" stroke="#7dffd2" stroke-width="5" class="fx kRel"/>
+  <path d="M360 435V455" stroke="#b6f7ff" stroke-width="4" stroke-dasharray="20 120" class="fx cm kA"/>
+  <path d="M360 680V715" stroke="#b6f7ff" stroke-width="4" stroke-dasharray="16 100" class="fx cm kB"/>
+  <path d="M360 920V950" stroke="#b6f7ff" stroke-width="4" stroke-dasharray="20 120" class="fx cm kC"/>
+  <path d="M250 960V940H50V615H73" stroke="#ffc873" stroke-width="4" stroke-dasharray="26 580" class="fx cm kRW"/>
+  <path d="M360 1150V1180" stroke="#b6f7ff" stroke-width="4" stroke-dasharray="20 120" class="fx cm kD"/>
+  <path d="M360 1353V1440H20V220H63" stroke="#d7bbff" stroke-width="4" stroke-dasharray="34 1700" class="fx cm kL"/>
+</svg>

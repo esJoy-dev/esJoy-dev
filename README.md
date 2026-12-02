@@ -2,13 +2,16 @@
 
 > I design and build agent systems that keep the user in charge.
 
-I'm a software engineer working across automation, AI, and infrastructure, with a background in security systems and networking. I build practical systems people can inspect, review, and maintain. My daily-driver agent workspace is [Gentle Shell](https://gentlemanprogramming.com/gentle-shell/).
+I'm a software engineer working across automation, infrastructure, pipeline workflows, and AI integration where it matters, with a background in security systems and networking. I build practical ecosystems users can inspect, review, and maintain. My daily drivers are [Gentle Shell](https://gentlemanprogramming.com/gentle-shell/) for my agent workspace and the [Zed editor](https://zed.dev/).
 
 <div align="center">
-  <img src="assets/engineering-workflow.svg" alt="User-led direction and release; agents implement and verify; findings can return for rework. Security checks inform design and release." width="100%" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/engineering-workflow-mobile.svg" />
+    <img src="assets/engineering-workflow.svg" alt="Users set direction and canonical project docs with agent research support; agents implement and verify; users review and approve release; declined work returns for rework." width="100%" />
+  </picture>
 </div>
 
-**The pattern:** people set direction and approve release; agents implement and verify; findings can return for rework.
+**The pattern:** users set direction and establish canonical project docs; agents assist with research, implement, and verify; users review and approve release; findings can return for rework.
 
 ## 🌱 Current Project
 
