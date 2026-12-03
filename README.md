@@ -1,53 +1,34 @@
-# 👋 Hello, I'm esJoy
+# 👋 Hello, I'm esJoy (Carlos)
 
 > I design and build agent systems that keep the user in charge.
 
-I bring full stack development, automation, AI, and infrastructure together into interconnected systems you can see, review and own. I enjoy understanding how independent technologies work and turning them into practical, maintainable ecosystems built with curiosity and clear documentation.
-
-## 🧭 Engineering Philosophy
-
-- **Understand and service the system.** Favor transparency, documentation, and transferable knowledge.
-- **Build for real use.** Prioritize maintainability over unnecessary complexity.
-- **Automate with intention.** Preserve user review and control where it matters.
-- **Stay adaptable.** Avoid unnecessary dependence on one model, platform, or provider.
-- **Keep exploring.** Experimentation is part of the engineering process.
+I'm a junior software engineer working across automation, infrastructure, pipeline workflows, and AI integration where it matters, with a background in security systems and networking. I build practical ecosystems User can inspect, review and maintain. My daily drivers are [Gentle Shell](https://gentlemanprogramming.com/gentle-shell/) for my agent workspace and the [Zed editor](https://zed.dev/) for debug and fix code.
 
 <div align="center">
-  <img src="assets/engineering-workflow.svg" alt="Animated engineering loop: the user sets direction in Explore and Architect; agents iterate an Implement-Verify delivery loop; the user approval gate declines work once, then approves on the second pass; Release powers on only after approval and feeds an operate-and-learn arc back into direction. Security runs across every phase. Animation is decorative; the static diagram is complete on its own." width="100%" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/engineering-workflow-mobile.svg" />
+    <img src="assets/engineering-workflow.svg" alt="Users set direction and canonical project docs with agent research support; agents implement and verify; users review and approve release; declined work returns for rework." width="100%" />
+  </picture>
 </div>
 
-## 🛠️ Focus Areas & Stack
+**The pattern:** User set direction and establish canonical project docs, agents assist with research, implement, and verify; findings can return for rework then user review and approve release.
 
-| Area | What it means | Tools |
-| --- | --- | --- |
-| **Automation Systems** | Connecting workflows and reducing repetitive operations. | n8n · ComfyUI |
-| **AI Integration & Agents** | Model orchestration, tool integrations, practical AI workflows. | [Gentle Stack](https://gentlemanprogramming.com/gentle-shell/) · llama.cpp · Cloud models · MCP |
-| **Infrastructure & Self-Hosting** | Local environments, containers, cloud services, connected systems. | Linux & other OS · Docker · Cloudflare · Supabase (PostgreSQL) · other databases in progress |
+## 🌱 Current Project
 
-_The tools and environments I use are not a claim of equal expertise in each. Terminal-first workflows._
+### [NeoDome — live project ↗](https://neodome.app) "Beta"
 
-[Gentle Shell](https://gentlemanprogramming.com/gentle-shell/) It's my daily driver coding agent workspace where keeping the user in charge is the actual runtime. Agents iterate, a review gate decides, and nothing ships without my approval. Gratitude to its [developer](https://github.com/Gentleman-Programming) for building full control and review into the defaults.
+An evolving digital ecosystem exploring local&cloud agents, self-hosted infrastructure and workflows designed to stay under the user's control.
 
-## 🧪 The LAB
+## 🧪 The LAB "Beta"
 
-Self-hosted bench on my own hardware. Workloads and data stay local unless I explicitly decide otherwise; when the work calls for cloud models, they run through the same gated, authenticated paths. Cloud is part of my daily work and the bench is the foundation, not a purity contest. Services are loopback-only by default; anything that must be reached remotely goes through an authenticated gateway, never a raw port. Agents propose I review, refine, and approve. Nothing ships without passing the gate.
-
-- **Audit first.** Every change starts read-only: inventory, probe, understand then act.
-- **Hunt your own leaks.** Audits have caught my own services bound wider than they should be → remediated, documented, runbooked.
-- **Runbooks.** If it surprised me once, it's written down and the lesson persists across sessions through agent memory.
-
-_Methods and lessons are shared at concept level on purpose: never live endpoints, ports, or versions._
-
-## 🌱 The Dome Connection
-
-[Dome](https://neodome.app) is a framework I'm developing around interconnected digital ecosystems: local agents, self-hosted infrastructure, and workflows that stay under the user's control. Growth and adaptation: roots that connect the ecosystem's components while keeping the system understandable. Dome is one expression of my engineering philosophy, not the limit of what I design. → **[Visit Dome](https://neodome.app)**
+A self-hosted build space for turning emerging infrastructure and automation into useful working systems. I prototype
+integrations, refine workflows against real world needs. Lessons and documentation worth reusing will be shared when they’re ready and safe to
+publish.
 
 ## 🤝 Let's Connect
 
-I'm interested in thoughtful collaborations, technical projects, open source work, and conversations about building better systems.
+I'm interested in thoughtful collaborations, technical projects and open source work.
 
-- 📧 **Email:** [Get in touch](mailto:carlosmz@neodome.app)
-
----
-
-<div align="center"><sub><i>Think independently. Build intentionally. Connect everything.</i></sub></div>
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/esjoy/)
+- **Telegram:** [Message me](https://t.me/esjoyy)
+- **Email:** [Get in touch](mailto:carlosmz@neodome.app)
