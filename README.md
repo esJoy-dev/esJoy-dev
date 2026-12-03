@@ -17,7 +17,7 @@ I'm a junior software engineer working across automation, infrastructure, pipeli
 
 ### [NeoDome — live project ↗](https://neodome.app) "Beta"
 
-An evolving digital ecosystem exploring local&cloud agents, self-hosted infrastructure, and workflows designed to stay under the user's control.
+An evolving digital ecosystem exploring local&cloud agents, self-hosted infrastructure and workflows designed to stay under the user's control.
 
 ## 🧪 The LAB "Beta"
 
