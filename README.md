@@ -1,8 +1,8 @@
-# 👋 Hello, I'm esJoy
+# 👋 Hello, I'm esJoy (Carlos)
 
 > I design and build agent systems that keep the user in charge.
 
-I'm a software engineer working across automation, infrastructure, pipeline workflows, and AI integration where it matters, with a background in security systems and networking. I build practical ecosystems users can inspect, review, and maintain. My daily drivers are [Gentle Shell](https://gentlemanprogramming.com/gentle-shell/) for my agent workspace and the [Zed editor](https://zed.dev/).
+I'm a junior software engineer working across automation, infrastructure, pipeline workflows, and AI integration where it matters, with a background in security systems and networking. I build practical ecosystems User can inspect, review, and maintain. My daily drivers are [Gentle Shell](https://gentlemanprogramming.com/gentle-shell/) for my agent workspace and the [Zed editor](https://zed.dev/) for debug and fix code.
 
 <div align="center">
   <picture>
@@ -11,15 +11,15 @@ I'm a software engineer working across automation, infrastructure, pipeline work
   </picture>
 </div>
 
-**The pattern:** users set direction and establish canonical project docs; agents assist with research, implement, and verify; users review and approve release; findings can return for rework.
+**The pattern:** User set direction and establish canonical project docs, agents assist with research, implement, and verify; findings can return for rework and user review, approve release.
 
 ## 🌱 Current Project
 
-### [NeoDome — live project ↗](https://neodome.app)
+### [NeoDome — live project ↗](https://neodome.app) "Beta"
 
-An evolving digital ecosystem exploring local agents, self-hosted infrastructure, and workflows designed to stay under the user's control.
+An evolving digital ecosystem exploring local&cloud agents, self-hosted infrastructure, and workflows designed to stay under the user's control.
 
-## 🧪 The LAB
+## 🧪 The LAB "Beta"
 
 A self-hosted bench for testing infrastructure and automation ideas. I'll share reusable notes and sanitized examples when they're ready to be useful and safe to publish.
 
