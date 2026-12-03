@@ -2,7 +2,7 @@
 
 > I design and build agent systems that keep the user in charge.
 
-I'm a junior software engineer working across automation, infrastructure, pipeline workflows, and AI integration where it matters, with a background in security systems and networking. I build practical ecosystems User can inspect, review, and maintain. My daily drivers are [Gentle Shell](https://gentlemanprogramming.com/gentle-shell/) for my agent workspace and the [Zed editor](https://zed.dev/) for debug and fix code.
+I'm a junior software engineer working across automation, infrastructure, pipeline workflows, and AI integration where it matters, with a background in security systems and networking. I build practical ecosystems User can inspect, review and maintain. My daily drivers are [Gentle Shell](https://gentlemanprogramming.com/gentle-shell/) for my agent workspace and the [Zed editor](https://zed.dev/) for debug and fix code.
 
 <div align="center">
   <picture>
@@ -11,7 +11,7 @@ I'm a junior software engineer working across automation, infrastructure, pipeli
   </picture>
 </div>
 
-**The pattern:** User set direction and establish canonical project docs, agents assist with research, implement, and verify; findings can return for rework and user review, approve release.
+**The pattern:** User set direction and establish canonical project docs, agents assist with research, implement, and verify; findings can return for rework then user review and approve release.
 
 ## 🌱 Current Project
 
@@ -21,11 +21,13 @@ An evolving digital ecosystem exploring local&cloud agents, self-hosted infrastr
 
 ## 🧪 The LAB "Beta"
 
-A self-hosted bench for testing infrastructure and automation ideas. I'll share reusable notes and sanitized examples when they're ready to be useful and safe to publish.
+A self-hosted build space for turning emerging infrastructure and automation into useful working systems. I prototype
+integrations, refine workflows against real world needs. Lessons and documentation worth reusing will be shared when they’re ready and safe to
+publish.
 
 ## 🤝 Let's Connect
 
-I'm interested in thoughtful collaborations, technical projects, and open-source work.
+I'm interested in thoughtful collaborations, technical projects and open source work.
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/esjoy/)
 - **Telegram:** [Message me](https://t.me/esjoyy)
